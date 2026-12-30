@@ -1,0 +1,26 @@
+# Python environments
+.python/
+.venv/
+env/
+venv/
+
+# Runtime databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+data/backup/
+
+# Downloaded videos
+video/
+
+# Local bookmark exports (may contain private browsing data)
+/bookmarks*.html
+
+# Runtime caches and temporary files
+.cache/
+.tmp/
+__pycache__/
+*.py[cod]
